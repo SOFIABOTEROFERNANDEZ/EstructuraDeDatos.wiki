@@ -1,4 +1,4 @@
-![Juego de Cartas](./imagenes/juego_cartas.jpeg)
+![Juego de Cartas](https://raw.githubusercontent.com/SOFIABOTEROFERNANDEZ/EstructuraDeDatos/main/imagenes/juego_cartas.jpeg)
 # Manual Oficial del Juego de Cartas Acumulativo
 
 ## 1. Descripción General del Proyecto
